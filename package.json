@@ -1,0 +1,11 @@
+{
+  "name": "vatican-coc-bot",
+  "version": "1.0.0",
+  "main": "coc-bot.js",
+  "scripts": {
+    "start": "node coc-bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3"
+  }
+}
